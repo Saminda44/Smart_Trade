@@ -13,8 +13,9 @@ import javax.mail.internet.MimeMessage;
 
 public class Mail {
 
-    private static final String APP_EMAIL = "samindamadhusanka9999@gmail.com";
-    private static final String APP_PASSWORD = "jzih mdto ffxp ujxs";
+    // Gmail address and app password are read from environment variables; never commit them.
+    private static final String APP_EMAIL = System.getenv("SMART_TRADE_MAIL_USER");
+    private static final String APP_PASSWORD = System.getenv("SMART_TRADE_MAIL_APP_PASSWORD");
 
     public static void sendMail(String email, String subject, String content) {
 

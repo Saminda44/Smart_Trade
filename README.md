@@ -37,8 +37,9 @@ web/              # Pages: index, search, single-product, cart, checkout, my-acc
 
 1. Install a **JDK**, **NetBeans** with Java EE support, **GlassFish** (Java EE 7) and **MySQL**.
 2. Create a MySQL database named `smart_trade`.
-3. Set your own database username and password in `src/java/hibernate.cfg.xml`.
-4. Open the project in NetBeans, add the Hibernate and MySQL Connector/J libraries, then run it on GlassFish.
+3. Set your own database username and password in `src/java/hibernate.cfg.xml` (the committed value is a `CHANGE_ME` placeholder).
+4. For account-verification emails, set the `SMART_TRADE_MAIL_USER` and `SMART_TRADE_MAIL_APP_PASSWORD` environment variables (a Gmail address and an app password). Credentials are never stored in the code.
+5. Open the project in NetBeans, add the Hibernate and MySQL Connector/J libraries, then run it on GlassFish.
 
 ## 📄 License
 
